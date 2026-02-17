@@ -1,0 +1,81 @@
+import {
+  LayoutDashboard,
+  User,
+  CalendarCheck,
+  PlusCircle,
+  Hospital,
+  Users,
+  BarChart,
+} from "lucide-react";
+
+export const USER_NAV_DROPDOWN_ITEMS = {
+  user: [
+    {
+      name: "Dashboard",
+      href: "/dashboard",
+      icon: LayoutDashboard,
+    },
+
+    {
+      name: "My Appointments",
+      href: "/appointments",
+      icon: CalendarCheck,
+    },
+    {
+      name: "Book Appointment",
+      href: "/centers",
+      icon: PlusCircle,
+    },
+    {
+      name: "Profile",
+      href: "/profile",
+      icon: User,
+    },
+  ],
+
+  staff: [
+    {
+      name: "Dashboard",
+      href: "/staff/dashboard",
+      icon: LayoutDashboard,
+    },
+    {
+      name: "Center",
+      href: "/staff/hospital",
+      icon: Hospital,
+    },
+    {
+      name: "Profile",
+      href: "/staff/profile",
+      icon: User,
+    },
+  ],
+
+  admin: [
+    {
+      name: "Dashboard",
+      href: "/admin/dashboard",
+      icon: LayoutDashboard,
+    },
+    {
+      name: "Hospitals",
+      href: "/admin/hospitals",
+      icon: Hospital,
+    },
+    {
+      name: "Users",
+      href: "/admin/users",
+      icon: Users,
+    },
+    {
+      name: "Analytics",
+      href: "/admin/analytics",
+      icon: BarChart,
+    },
+    {
+      name: "Profile",
+      href: "/admin/profile",
+      icon: User,
+    },
+  ],
+} as const;
